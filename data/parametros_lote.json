@@ -1,0 +1,53 @@
+{
+  "harina_total_kg": 25.0,
+  "fraccion_harina_esponja": 0.40,
+  "formulacion_parte_1_pct_harina_total": {
+    "levadura_fresca": 1.6,
+    "agua": 25.0
+  },
+  "formulacion_parte_2_pct_harina_total": {
+    "agua": 24.0,
+    "azucar": 24.0,
+    "margarina": 13.0,
+    "manteca": 13.0,
+    "esencias": 0.4,
+    "frutos_secos": 60.0
+  },
+  "operacion": {
+    "T_ambiente_C": 24.0,
+    "T_agua_proceso_C": 10.0,
+    "fermentacion_1": {
+      "tiempo_min": 60.0,
+      "T_C": 31.0,
+      "HR_pct": 80.0
+    },
+    "mezclado_2": {
+      "tiempo_min": 25.0,
+      "T_objetivo_masa_C": 26.0,
+      "potencia_motor_kW": 11.0
+    },
+    "corte": {
+      "peso_pieza_g": 950.0
+    },
+    "moldeado": {
+      "peso_pirotin_g": 24.0
+    },
+    "fermentacion_2": {
+      "tiempo_min": 180.0,
+      "T_C": 31.0,
+      "HR_pct": 80.0
+    },
+    "horneado": {
+      "T_horno_C": 160.0,
+      "tiempo_min": 60.0,
+      "T_objetivo_miga_C": 93.0
+    },
+    "enfriado": {
+      "tiempo_min": 300.0,
+      "T_objetivo_salida_C": 28.0
+    },
+    "embolsado": {
+      "peso_bolsa_g": 12.0
+    }
+  }
+}
